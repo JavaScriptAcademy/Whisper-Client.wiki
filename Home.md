@@ -4,12 +4,18 @@
 ## Table of contents
 
 * [About](#about)
+* [Research on voice](#research on voice)
 * [Original Ideas](#original ideas)
 
 ## About
  - Our project has both server side and client side. 
   - The server side use [feathersjs](http://feathersjs.com/), which is the minimalist real-time framework for apps.
   - The client side is based on [ionic framework](http://ionicframework.com/), a front-end framework for developing hybrid mobile apps. 
+
+##Research on voice
+
+[urtzurd](http://urtzurd.github.io/html-audio/static/): `http://urtzurd.github.io/html-audio/static/`
+
 
 ## Original Ideas
  - Our original ideas of this project is to build a totally anonymous voice chatting system. Whenever a new user sign in to our system, he/she will be given a random name and profile image. We also provide functions to change the effect of voice for each message, like you can choose either a child's voice or a robot's voice. 
