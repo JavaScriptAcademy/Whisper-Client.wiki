@@ -12,9 +12,9 @@
   - The server side use [feathersjs](http://feathersjs.com/), which is the minimalist real-time framework for apps.
   - The client side is based on [ionic framework](http://ionicframework.com/), a front-end framework for developing hybrid mobile apps. 
 
-##Research on voice
+##sound changer
 
-[urtzurd](http://urtzurd.github.io/html-audio/static/): `http://urtzurd.github.io/html-audio/static/`
+[soundtouch](http://codepen.io/eranshapira/pen/mnuoB): `http://codepen.io/eranshapira/pen/mnuoB`
 
 
 ## Original Ideas
